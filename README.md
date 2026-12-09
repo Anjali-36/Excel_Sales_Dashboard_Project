@@ -2,7 +2,7 @@
 
 ## Dashboard Preview
 
-![ABC Executive Summary & Profitability Dashboard](dashboard-preview.png)
+![ABC Executive Summary & Profitability Dashboard](Sales_Dashboard.png)
 
 ## Project Overview
 This project focuses on analyzing business performance and profitability using Microsoft Excel. It presents an executive summary dashboard to help understand key business metrics and financial performance.
